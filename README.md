@@ -1,16 +1,45 @@
-# React + Vite
+# 🚀 React Router Multi-Page App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This project is part of my React learning journey.
 
-Currently, two official plugins are available:
+In this project, I learned how React Router works and how to create multiple pages without reloading the browser.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📚 What I Learned
 
-## React Compiler
+- React Router setup
+- BrowserRouter
+- Routes and Route
+- Link component
+- Navigation without page reload
+- Single Page Application (SPA)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- 🏠 Home Page
+- 👤 About Page
+- 📞 Contact Page
+- Fast navigation using React Router
+- Clean and simple UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Technologies Used
+
+- React
+- React Router DOM
+- Vite
+- CSS
+
+## 🎯 What I Practiced
+
+This project helped me understand the difference between traditional page navigation and React Router navigation. I also practiced creating separate page components and connecting them using routes.
+
+---
+
+⭐ This project is part of my journey to become a React Frontend Developer.
+
+## 👩‍💻 Author
+
+**Warda Manzoor**
+
+Frontend Developer (React Learner)
+
+GitHub: https://github.com/warda-dev-coders
