@@ -1,45 +1,35 @@
-# 🚀 React Router Multi-Page App
+# 🚀 React Router Multi Page App
 
-This project is part of my React learning journey.
-
-In this project, I learned how React Router works and how to create multiple pages without reloading the browser.
-
-## 📚 What I Learned
-
-- React Router setup
-- BrowserRouter
-- Routes and Route
-- Link component
-- Navigation without page reload
-- Single Page Application (SPA)
-
-## ✨ Features
-
-- 🏠 Home Page
-- 👤 About Page
-- 📞 Contact Page
-- Fast navigation using React Router
-- Clean and simple UI
-
-## 🛠️ Technologies Used
-
-- React
-- React Router DOM
-- Vite
-- CSS
-
-## 🎯 What I Practiced
-
-This project helped me understand the difference between traditional page navigation and React Router navigation. I also practiced creating separate page components and connecting them using routes.
+A simple React application built to practice **React Router DOM** and **API integration using Axios**.  
+This project demonstrates how to build a multi-page application with dynamic routing in React.
 
 ---
 
-⭐ This project is part of my journey to become a React Frontend Developer.
+## ✨ Features
 
-## 👩‍💻 Author
+- 📄 Multi-page navigation (Home, About, Contact)
+- 🔗 React Router DOM setup
+- 👤 Dynamic User page using `useParams`
+- 🌐 API integration using Axios
+- ⏳ Loading and error handling states
+- ⚡ Clean and reusable component structure
 
-**Warda Manzoor**
+---
 
-Frontend Developer (React Learner)
+## 🧠 What I Learned
 
-GitHub: https://github.com/warda-dev-coders
+- React Router setup and navigation
+- Static vs dynamic routing
+- Using `useParams` for URL parameters
+- Fetching data from REST API using Axios
+- Handling loading and error states
+- Structuring React projects in a professional way
+
+---
+👩‍💻 Author
+Name: Warda
+Role: Frontend Developer (React Learner)
+GitHub: @warda-dev-coders
+Project Type: Learning Project (React Router + API Integration)
+
+## 📂 Project Structure
