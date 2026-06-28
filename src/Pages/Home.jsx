@@ -33,7 +33,7 @@ function Home() {
 
       {users.map((user) => (
         <div key={user.id}>
-          <Link to={`/User/${user.id}`}>
+          <Link to={`/Users/${user.id}`}>
             {user.name}
           </Link>
         </div>

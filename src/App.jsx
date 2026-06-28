@@ -4,6 +4,7 @@ import About from './Pages/About';
 import Contact from "./Pages/Contact";
 import Users from './Pages/Users';
 import './App.css'
+import Layout from "./Layout";
 import { Route, Routes } from 'react-router-dom';
 import {Link} from 'react-router-dom';
 function App() {
@@ -11,17 +12,14 @@ function App() {
 
   return (
     <>
-    <nav>
-      <Link to="/">Home</Link>|{" "}
-      <Link to="/About">About</Link>|{" "}
-      <Link to="/Contact">Contact</Link>|{" "}
-      <Link to="/User/1">User</Link>
-    </nav>
-   <Routes>
-      <Route path='/' element={<Home/>}/>
-      <Route path='/About' element={<About/>}/>
-      <Route path='/Contact' element={<Contact/>}/>
-      <Route path='/Users/:id' element={<Users/>}/>
+
+     <Routes>
+      <Route path="/" element={<Layout />}>
+        <Route index element={<Home />} />
+        <Route path="about" element={<About />} />
+        <Route path="contact" element={<Contact />} />
+        <Route path="User/:id" element={<Users />} />
+      </Route>
     </Routes>
     </>
   );
