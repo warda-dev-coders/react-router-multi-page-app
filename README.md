@@ -1,35 +1,53 @@
-# 🚀 React Router Multi Page App
+# ⚛️ React Router Multi Page App
 
-A simple React application built to practice **React Router DOM** and **API integration using Axios**.  
-This project demonstrates how to build a multi-page application with dynamic routing in React.
-
----
-
-## ✨ Features
-
-- 📄 Multi-page navigation (Home, About, Contact)
-- 🔗 React Router DOM setup
-- 👤 Dynamic User page using `useParams`
-- 🌐 API integration using Axios
-- ⏳ Loading and error handling states
-- ⚡ Clean and reusable component structure
+A simple React project to learn **React Router, Nested Routes, Layout system, and Dynamic Routing**.
 
 ---
 
-## 🧠 What I Learned
+## 🚀 Features
 
-- React Router setup and navigation
-- Static vs dynamic routing
-- Using `useParams` for URL parameters
-- Fetching data from REST API using Axios
-- Handling loading and error states
-- Structuring React projects in a professional way
+- Multi-page routing (Home, About, Contact)
+- Layout system with shared Navbar
+- Nested Routes using `Outlet`
+- Dynamic routing using `useParams`
+- User detail page with ID
 
 ---
+
+## 🧠 Key Concept
+
+### Layout + Outlet
+
+- `Layout` contains common UI (Navbar)
+- `Outlet` renders child pages inside Layout
+Layout
+├── Navbar
+└── Outlet → (Home / About / Contact / User)
+
+---
+
+## 🌐 Routes
+
+- `/` → Home  
+- `/about` → About  
+- `/contact` → Contact  
+- `/user/:id` → User Details  
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- React Router DOM
+- Vite
+
+---
+
+## 🚀 Run Project
+
+```bash
+npm install
+npm run dev
 👩‍💻 Author
-Name: Warda
-Role: Frontend Developer (React Learner)
-GitHub: @warda-dev-coders
-Project Type: Learning Project (React Router + API Integration)
 
-## 📂 Project Structure
+Warda
